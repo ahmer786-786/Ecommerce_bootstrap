@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>AdminPanel</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+
+    <!-- font family-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+
+    <!-- Slick theme CSS (optional) -->
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/admin.css">
+    <!-- Slick JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+</head>
+
+<body>
+
+    <!-- ========== Start header ========== -->
+    <header>
+
+    </header>
+    <!-- ========== End header ========== -->
+
+    <main>
+
+        <!-- ========== Start contact section ========== -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <button class="btn offcanva-btn" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+                        <i class="fa-solid fa-bars fa-2x"></i>
+                    </button>
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+                        aria-labelledby="offcanvasExampleLabel">
+                        <div class="offcanvas-header">
+                            <h3 class="offcanvas-title fw-bold" id="offcanvasExampleLabel">Account</h3>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <div class="offcanva-list">
+                                <ul class="ps-0 topMargin">
+                                    <li class="account-link link-active"><button onclick="show('Dashboard');"
+                                            class="border-0 bg-transparent Dashboard">
+                                            Dashboard</button>
+                                    </li>
+                                    <li class="account-link"><button onclick="show('Users');"
+                                            class="border-0 bg-transparent Users">
+                                            Users</button>
+                                    </li>
+                                    <li class="account-link"><button onclick="show('allOrders');"
+                                            class="border-0 bg-transparent allOrders">
+                                            All Orders</button>
+                                    </li>
+                                    <li class="account-link"><button onclick="show('addProduct');"
+                                            class="border-0 bg-transparent addProduct">
+                                            Add Product</button>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 account-right-container topMargin">
+                        <div class="offcanva-list">
+                            <h1 class="fw-bold mb-0">Admin</h1>
+                            <ul class="ps-0 topMargin">
+                                <li class="account-link link-active"><button onclick="show('Dashboard');"
+                                        class="border-0 bg-transparent Dashboard">
+                                        Dashboard</button>
+                                </li>
+                                <li class="account-link"><button onclick="show('Users');"
+                                        class="border-0 bg-transparent Users">
+                                        Users</button>
+                                </li>
+                                <li class="account-link"><button onclick="show('allOrders');"
+                                        class="border-0 bg-transparent allOrders">
+                                        All Orders</button>
+                                </li>
+                                <li class="account-link"><button onclick="show('addProduct');"
+                                        class="border-0 bg-transparent addProduct">
+                                        Add Product</button>
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- ========== Start Add Product content ========== -->
+                    <div class="col-lg-9 topMargin">
+                        <div class=" row">
+                            <div class="col-12 d-flex justify-content-between">
+                                <h1 class="mb-0">WellCome <span class="userName">Ahmer</span></h1>
+                                <div class="nav-item dropdown profile-dropdown">
+                                    <div class="nav-item dropdown dropdown-container">
+                                        <button class="btn dropdown-toggle logout-toggle" type="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            <img src="" alt="">
+                                        </button>
+                                        <ul class="dropdown-menu wish-dropdown-menu logout-dropdown">
+                                            <li><img src="assets/images/dropdownImages/Icon-logout.png" alt=""><a
+                                                    class="dropdown-item" href="#">Logout</a></li>
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="col-12 content hide mt-5" id="addProduct">
+                                <form
+                                    class="row px-sm-4 px-3 shadow gy-4 py-4 m-0 h-100 contact-right-container justify-content-center"
+                                    action="" enctype="multipart/form-data">
+                                    <input class="edit" placeholder="Add Product" readonly>
+                                    <div class="col-12 px-sm-2 px-0">
+                                        <label for="" class="fw-bold mb-1">Product Name</label>
+                                        <input type="text" placeholder="" class="w-100 border-0 px-3">
+                                    </div>
+                                    <div class="col-12 px-sm-2 px-0">
+                                        <label for="" class="fw-bold mb-1">Price</label>
+                                        <input type="text" placeholder="" class="w-100 border-0 px-3">
+                                    </div>
+                                    <div class="col-12 px-sm-2 px-0">
+                                        <label for="" class="fw-bold mb-1">Total Price</label>
+                                        <input type="text" placeholder=""
+                                            class="w-100 border-0 px-3">
+                                    </div>
+                                    <div class="col-12 px-sm-2 px-0">
+                                        <label for="" class="fw-bold mb-1">Description</label>
+                                        <input type="text" placeholder=""
+                                            class="w-100 border-0 px-3">
+                                    </div>
+                                    <div class="col-12 px-sm-2 px-0">
+                                        <label for="" class="fw-bold mb-1">Keywords</label>
+                                        <input type="text" placeholder=""
+                                            class="w-100 border-0 px-3">
+                                    </div>
+                                    <div class="col-12 px-sm-2 px-0">
+                                        <label for="" class="fw-bold mb-1">Add Images</label>
+                                        <input type="file" placeholder="" name="Images[]"
+                                            class="w-100 border-0 px-3" multiple required>
+                                    </div>
+
+
+                                    <div class="d-flex justify-content-end flex-sm-row flex-column px-sm-3 px-0">
+                                        <button class=" border-0  py-2 px-5 me-3 bg-transparent">Cancel</button>
+                                        <button class="main-btn border-0  py-2 px-5 mt-sm-0 mt-3 " type="submit">Add Product</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ========== End Add Product content ========== -->
+
+                    <!-- ========== Start order content ========== -->
+                    <div class="table-responsive col-lg-9 content hide" id="order">
+                        <input class="edit" placeholder="Your Orders" readonly>
+                        <table class="table cart-table order-table mt-3">
+                            <thead>
+                                <tr class="table-row">
+                                    <th>#</th>
+                                    <th>Product Name</th>
+                                    <th>Price</th>
+                                    <th>Quantity</th>
+                                    <th>Payment Type</th>
+                                    <th>Total Price</th>
+                                    <th>Status</th>
+                                    <th>Operations</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <!-- ========== End order content ========== -->
+
+                    <!-- ========== Start cancel content ========== -->
+
+                    <!-- ========== End cancel content ========== -->
+                </div>
+            </div>
+        </section>
+        <!-- ========== End contact section ========== -->
+
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
